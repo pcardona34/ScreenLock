@@ -1,0 +1,17 @@
+{
+    ApplicationDescription = "Screen locker for the Agnostep Desktop Project";
+    ApplicationName = ScreenLock;
+    ApplicationRelease = "0.3";
+    Authors = (
+	"Patrick CARDONA"
+    );
+    Copyright = "Copyright (C) 2026 - Part of Agnostep Desktop";
+    CopyrightDescription = "Released under GNU General Public License 3.0";
+    FullVersionID = "0.3.0";
+    NSExecutable = ScreenLock;
+    NSMainNibFile = ;
+    NSPrincipalClass = NSApplication;
+    NSRole = Application;
+    NSIcon = "ScreenLock.tiff";
+    GSHelpContentsFile = "ScreenLock.help";
+}
